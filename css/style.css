@@ -1,0 +1,316 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+input {
+    border: none;
+}
+a{
+    text-decoration: none;
+}
+/* ---------CSS Variables ---------*/
+:root{
+    --mycolor: orangered;
+}
+/*-----------top-bar---------------*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.603);
+    height: 100px;
+    padding: 0 100px;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    backdrop-filter: blur(5px);
+}
+header h2:hover {
+    text-shadow: 0 0 30px orangered;
+    cursor: pointer;
+}
+.navbar a {
+    color: white;
+    font-size: 18px;
+    margin: 0 20px;
+    padding-bottom: 5px;
+}
+.orangered{
+    color: var(--mycolor);
+}
+.active{
+    color: var(--mycolor) !important;
+    border-bottom: 3px solid orangered;
+    padding-bottom: 5px;
+}
+.navbar a:hover{
+    color: var(--mycolor) !important;
+    border-bottom: 3px solid orangered !important;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+.navbar a:not(.active){
+    border-bottom: 3px solid transparent;
+}
+.btn {
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(3, 0, 0);
+    border-radius: 5px;
+    padding: 12px 30px;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: var(--mycolor);
+ color: white;
+ border: 1px solid orangered;
+ box-shadow: 0 0 30px orangered;
+}
+.burger-menu{
+    display: none;
+     font-size: larger;
+}
+/*------------------section1--------------------*/
+.section1{
+    display: flex;
+    padding: 0 100px;
+    margin-top: 120px;
+}
+.right-side{
+    width: 60%;
+    text-align: center;
+}
+.right-side img{
+    height: 300px;
+    width: 30vw;
+    border-radius: 50%;
+    margin: 40px 0;
+}
+.left-side{
+    width: 40%;
+}
+.left-side h2 {
+    font-size: 62px;
+}
+.left-side p {
+    padding: 15px 0;
+    width: 70%;
+    text-align: justify;
+}
+.frm1 {
+    margin-top: 30px;
+}
+.frm1 a:first-child {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+}
+.frm1 a:first-child:hover{
+    background-color: white;
+    color: black;
+    box-shadow: none;
+}
+.frm1 a:last-child {
+    background-color: var(--mycolor);
+    color: white;
+    border: 2px solid black;
+}
+.frm1 a:last-child:hover{
+    background-color: white;
+    color: var(--mycolor);
+    box-shadow: none;
+}
+/*---------------section2---------------------*/
+.section2 {
+    background-color: rgb(33, 31, 31);
+    color: white;
+    padding: 50px 100px;
+    flex-direction: row-reverse;
+}
+/*-------------------contact-----------------------*/
+.frm2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    gap: 20px;
+}
+.frm2 h2 {
+    text-align: center;
+}
+.frm2 input,textarea{
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    padding:  15px;
+    border: 2px solid rgba(20, 20, 20, 0.658);
+    border-radius: 10px;
+    background-color: rgba(255, 68, 0, 0.055);
+    width: 80%;
+}
+.btn-form{
+max-width: 100%;
+white-space: nowrap;
+margin: 15px auto;
+
+}
+/*------------------footer------------------*/
+footer{
+    background-color: rgb(33, 31, 31);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+footer a{
+    color: white;
+}
+.social{
+    padding: 10px 0;
+}
+.social a{
+font-size: 20px;
+margin: 0 10px;
+}
+.social svg{
+    border: 2px solid orangered;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 0 10px orangered;
+}
+.social svg:hover{
+    transition: all  0.3s ease;
+    border-color: white;
+    transform: scale(1.1) translateY(-10px);
+
+}
+.footer-nav{
+    padding: 10px 0;
+}
+.footer-nav a{
+    margin: 10px;
+    border-bottom: 3px solid transparent;
+}
+.footer-nav a:hover{
+    border-bottom: 3px solid orangered;
+    color: orangered;
+    transition: all  0.3s ease;
+}
+footer div:last-child{
+    padding: 10px 0;
+}
+/*--------------responsive-------------------*/
+@media only screen and (max-width: 999px) {
+      header{
+        padding: 0 50px;
+    }
+    header h2{
+        font-size: larger;
+    }
+    .navbar a{
+        margin: 0 15px;
+        font-size: 16px;
+    }
+    .btn{
+        padding: 8px 22px;
+    }
+ .section1{
+    flex-direction: column-reverse;
+   }
+   .left-side , .right-side{
+    text-align: center;
+    width: 95%;
+   }
+   .left-side p {
+    width: 90%;
+   }
+   .right-side img {
+    width: 40vw;
+    height: 250px;
+   }
+    header h2{
+      display: none;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    .navbar{
+     display: none;
+    }
+    .burger-menu{
+       display: inline;
+    }
+  
+   .left-side a{
+    font-size: 12px;
+    padding: 6px 17px;
+   }
+    .right-side img{
+        height: 150px;
+    }
+  .left-side p{
+    margin: 0 auto;
+  }
+   .left-side h2{
+    margin: 0 auto;
+  }
+   .frm1{
+  margin: 10px auto;
+  }
+   .frm2 button{
+    font-size: 10px;
+   }
+}
+
+@media only screen and (max-width: 600px) {
+   .left-side h2{
+    font-size: 25px;
+   } 
+   .right-side img{
+    margin: 15px 0;
+    height: 130px;
+   }
+   .btn{
+     font-size: 12px;
+        padding: 6px 18px;
+   }
+    .left-side a{
+    font-size: 10px;
+    padding: 5px 15px;
+   }
+   .left-side p{
+    width: 100%;
+    text-align:center;
+  }
+   .footer-nav a{
+    font-size: 12px;
+   }
+   footer span{
+    font-size: 10px;
+   }
+}
+
+@media only screen and (max-width: 400px){
+     .section1{
+        padding: 60px 100px 0;
+    }
+    .section2{
+        padding: 80px 100px;
+    }
+    .left-side {
+        width: 140%;
+        margin-left: -25px;
+        margin-bottom: -60px;
+    }
+    .right-side{
+        margin-top: -80px;
+    }
+   .frm2{
+    padding: 50px;
+   }
+   .footer-nav{
+    padding: 10px 20px;
+   }
+
+}
